@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Crafty</title>
+  <style>
+    body {
+      font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+      background: linear-gradient(135deg, #ffecd2, #fcb69f);
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    header {
+      background: #ff6f91;
+      padding: 30px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      font-size: 3em;
+      margin: 0;
+    }
+
+    nav {
+      background: #ffc75f;
+      padding: 10px;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #333;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #ff6f91;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .gallery div {
+      background: white;
+      padding: 10px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .blog-post {
+      background: white;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    footer {
+      background: #ff6f91;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Crafty</h1>
+  <p>A colorful place for my crafts & creativity 🌈</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#gallery">Craft Gallery</a>
+  <a href="#blog">Blog</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Welcome to Crafty! This is where I share the crafts I make just for fun.
+    I love experimenting with colors, textures, and ideas, and this site is my creative journal.
+  </p>
+</section>
+
+<section id="gallery">
+  <h2>Craft Gallery</h2>
+  <div class="gallery">
+    <div>
+      <img src="https://via.placeholder.com/300x200" alt="Craft 1">
+      <p>My first craft 🌟</p>
+    </div>
+    <div>
+      <img src="https://via.placeholder.com/300x200" alt="Craft 2">
+      <p>Colorful creation 🎨</p>
+    </div>
+    <div>
+      <img src="https://via.placeholder.com/300x200" alt="Craft 3">
+      <p>Handmade fun ✂️</p>
+    </div>
+  </div>
+</section>
+
+<section id="blog">
+  <h2>Craft Blog</h2>
+
+  <div class="blog-post">
+    <h3>My First Craft Post</h3>
+    <p><em>Posted just for fun 💕</em></p>
+    <p>
+      Today I worked on a fun craft project and experimented with colors.
+      I didn’t worry about perfection — just enjoying the process!
+    </p>
+  </div>
+
+  <div class="blog-post">
+    <h3>Why I Love Crafting</h3>
+    <p>
+      Crafting helps me relax and express myself. I love trying new materials
+      and seeing what I can create with my hands.
+    </p>
+  </div>
+
+</section>
+
+<footer>
+  <p>© Crafty — Made with creativity ✨</p>
+</footer>
+
+</body>
+</html>
